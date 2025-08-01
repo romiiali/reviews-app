@@ -48,7 +48,7 @@ export const Card = () => {
 
         <div className='py-3'>
           <h1 className='text-3xl font-normal'>{name}</h1>
-          <h2 className='text-blue-600 text-xl'>Occupation: {job}</h2>
+          <h2 className='text-blue-600 text-xl'>{job}</h2>
         </div>
 
         <p className='text-gray-600 font-normal px-4'>{text}</p>
